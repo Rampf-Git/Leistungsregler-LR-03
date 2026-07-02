@@ -1,8 +1,10 @@
-# LR03 – Power Regulator Control System
+# LR-03 – Power Regulator Control System
 
-This repository contains the official project releases for the **LR03 Power Regulator Control System**.
+https://www.rampf.de/
 
-It is intended for deployment, maintenance, and optional modification of the LR03 system using Siemens TIA Portal.
+This repository contains the official project releases for the **LR-03 Power Regulator Control System**.
+
+It is intended for deployment, maintenance, and optional modification of the LR-03 system using Siemens TIA Portal.
 
 ---
 
@@ -11,7 +13,7 @@ It is intended for deployment, maintenance, and optional modification of the LR0
 To open, extract, and download this project to a device, the following software is required:
 
 - Siemens TIA Portal V20 or newer
-- Compatible hardware configuration for LR03 system
+- Compatible hardware configuration for LR-03 system
 - Appropriate access rights for PLC/HMI download
 
 Older versions of TIA Portal may not support this project format.
@@ -20,7 +22,7 @@ Older versions of TIA Portal may not support this project format.
 
 ## Project Purpose
 
-The LR03 system is designed to control and monitor power regulation processes through a Siemens PLC and KTP700 HMI panel.
+The LR-03 system is designed to control and monitor power regulation processes through a Siemens PLC and KTP700 HMI panel.
 
 Key features include:
 - Temperature and block-based control logic
