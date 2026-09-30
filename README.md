@@ -52,7 +52,7 @@ Always use the latest stable release unless a specific version is required.
 2. Extract the project archive
 3. Open the project in Siemens TIA Portal V20 or newer
 4. Verify hardware configuration matches the target system
-5. Download program and HMI to the device
+5. Upload the program to the CPU and HMI.
 6. Perform a functional system check before operation
 
 ---
@@ -61,9 +61,10 @@ Always use the latest stable release unless a specific version is required.
 
 When updating an existing installation:
 - Create a backup of the current project and PLC program
+- Create a backup of the recipes using a USB-stick
 - Review release notes before deployment
 - Ensure compatibility with existing hardware configuration
-- Test system behavior after update before returning to production use
+- Test system behaviour after update before returning to production use
 
 ---
 
@@ -73,7 +74,7 @@ This project may be modified by users according to their own requirements.
 
 However:
 - Any modifications are performed at the user’s own responsibility
-- The original system behavior may change if logic or hardware configuration is altered
+- The original system behaviour may change if logic or hardware configuration is altered
 - It is recommended to document all changes for maintenance purposes
 
 ---
